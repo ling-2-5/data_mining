@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.ipynb_checkpoints/
+*.ipynb
+
+# Zip archives
+*.zip
+
+# Large data / reading materials (keep only quiz folders)
+reading-materials_week*/
+code_week*/
+week*_code/
+MDS5020-Group Project/
+MDS5020-Individual Project/
+
+# OS
+.DS_Store
+Thumbs.db
