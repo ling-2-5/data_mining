@@ -1,0 +1,101 @@
+﻿Unnamed: 0,news_title,news_sentiment,source_row,pred_sentiment,sentiment_reason,status,is_correct
+1,中青宝业绩变脸预亏2200余万,-1,1,-1,"The headline indicates a significant decrease in earnings, suggesting negative financial implications for the company.",ok,True
+2,森源电气拟1.5亿收购东标电气55%股权,1,2,1,The headline suggests a significant business development and expansion through acquisition.,ok,True
+3,华东医药一季度净利同比增70%,1,3,1,"Net profit increased by 70% year-on-year, indicating improved financial performance.",ok,True
+4,康恩贝去年净利同比增长32%,1,4,1,"Net profit increased by 32% year-on-year, indicating improved financial performance.",ok,True
+5,AstraZeneca Explores Potential Deal With Acerta for Cancer Drug,1,5,1,Exploring a potential deal suggests positive business development opportunities.,ok,True
+6,india 's tata to merge consumer mobile businesses under bharti airtel,1,6,1,The merger suggests a strategic business development and potential growth opportunities.,ok,True
+7,北京国资委维稳序幕拉开 首创股份获11亿增持,1,7,1,"The headline indicates a significant increase in shareholding, which is generally seen as a positive sign for the company.",ok,True
+8,"`` We are happy to be working with Rapala to encourage boaters and anglers to introduce newcomers to the sport , '' said RBFF President & CEO Frank Peterson .",1,8,1,"The headline indicates a positive collaboration between RBFF and Rapala, which is likely to have a positive impact on the sport of boating and angling.",ok,True
+9,广发证券预增约4倍 上市券商上半年业绩大增可期,1,9,1,"The headline indicates a significant increase in earnings, which is positive for the company and the industry.",ok,True
+10,Sales have risen in other export markets .,1,10,1,Increased sales in export markets indicate growth and improved financial performance.,ok,True
+11,"Britain's FTSE hits three-week low as financials, Tesco fall",-1,11,-1,The FTSE hitting a three-week low indicates a negative financial sentiment due to falling financials and Tesco.,ok,True
+12,国恒武锅明日“最后一秀” 持股者恐难“全身而退”,-1,12,-1,"The headline suggests that shareholders may struggle to exit the company without losses, indicating a negative financial implication for the company.",ok,True
+13,"mah sing 2q net profit up 2%, sees rm819.3m sales in 1h",1,13,1,"Net profit increased by 2% and sales reached RM819.3 million in the first half, indicating positive financial performance.",ok,True
+14,This is bad news for the barbeque season .,-1,14,-1,"The headline indicates negative implications for the barbeque season, suggesting a downturn or issue that could affect the industry or market.",ok,True
+15,神农大丰一季度预亏,-1,15,-1,"The headline indicates a projected loss for the first quarter, which is negative financial news.",ok,True
+16,粤高速拟购40多亿元资产三大战投积极捧场,1,16,1,"The headline suggests a significant asset purchase and support from major investors, indicating positive financial implications for the company.",ok,True
+17,"on trade war 's front line, car parts makers see orders dry up",-1,17,-1,Orders drying up indicates a negative impact on car parts manufacturers.,ok,True
+18,风华高科5.92亿元加码可穿戴,1,18,1,"The headline indicates an investment in wearable technology, which suggests growth and expansion for the company.",ok,True
+19,林州重机：上半年盈利变大幅预亏,-1,19,-1,"The headline indicates a significant decrease in profits, which is negative for the company.",ok,True
+20,百视通3.55亿定增广电网络成第二大股东,1,20,1,"The headline indicates that Baishi Tong has become the second-largest shareholder in Guangdi Network through a 355 million yuan private placement, which is generally seen as a positive financial development for both companies.",ok,True
+21,Johnson Matthey sells research chemicals unit to Thermo Scientific,1,21,1,The sale of a unit indicates a strategic move and potential financial gain for Johnson Matthey.,ok,True
+22,豫园商城定增百亿打造互联网+黄金平台,1,22,1,"The headline suggests a significant investment in an internet-based gold platform, indicating positive financial implications for the company.",ok,True
+23,中国太保产险承保亏损董事长致歉,-1,23,-1,"The headline indicates a loss in underwriting and an apology from the chairman, suggesting negative financial implications for the company.",ok,True
+24,信披屡违规遭公开谴责 多伦股份被暂停信披直通车资格,-1,24,-1,"The company has been repeatedly violating disclosure regulations and has been publicly criticized, leading to the suspension of its direct disclosure qualification.",ok,True
+25,“高买贱卖”难持续西昌电力净利下降幅度大,-1,25,-1,"Net profit of Xichang Power decreases significantly, indicating negative financial implications.",ok,True
+26,"borneo oil bonus shares, warrants to be credited on may 26",1,26,1,The announcement of bonus shares and warrants indicates a positive financial development for the company.,ok,True
+27,重组完成神州高铁一季度净利大幅预增,1,27,1,"Net profit of China Railway Express Co., Ltd. is expected to increase significantly in the first quarter after restructuring.",ok,True
+28,四创电子遭控股股东累计减持2.34%股份,-1,28,-1,"The controlling shareholder has reduced its stake in SiChuang Electronics, indicating a potential loss of confidence in the company.",ok,True
+29,forest city: johor mb says inaccurate information led to misunderstanding on project,1,29,-1,Misunderstanding on a project indicates potential issues or inaccuracies that could negatively impact the company or project.,ok,False
+30,天壕节能重大资产重组被否,-1,30,-1,"The headline indicates a major asset restructuring of Tianhao Energy has been rejected, which suggests negative financial implications for the company.",ok,True
+31,保税科技控股子公司仓库发生火灾,-1,31,-1,The headline indicates a negative event that could impact the company's operations and financial stability.,ok,True
+32,顺荣三七：三七互娱业绩超预期,1,32,1,"The headline indicates that the company's performance exceeded expectations, which is a positive financial implication.",ok,True
+33,"( ADP News ) - Oct 31 , 2008 - Finnish food company Raisio Oyj ( OMX : RAIVV ) said today that its net profit jumped to EUR 16.4 million ( USD 20.9 m ) for the first nine months of 2008 from EUR 1.1 million for the same period of 2",1,33,1,Net profit increased significantly year-over-year.,ok,True
+34,包钢股份获2.21亿元政府补贴,1,34,1,"The headline indicates that Baogang Iron and Steel has received a government subsidy of 221 million yuan, which is a positive financial development for the company.",ok,True
+35,沙河股份一季度净利预降超99%,-1,35,-1,"Net profit is expected to drop significantly, indicating financial distress.",ok,True
+36,"auditor-general and pac should investigate cause of shenanigans in fgv, says dap 's pua",-1,36,-1,"The headline suggests an investigation into improper activities, indicating potential negative financial implications for the company.",ok,True
+37,川投能源控股股东提议10转10并派现3元,1,37,1,The proposal for a 10-for-10 stock split and a cash dividend indicates positive financial developments for the company.,ok,True
+38,乐视网承认动漫频道审核把关不严,-1,38,-1,"The headline indicates that LeTV has admitted to insufficient oversight in the review of its animation channel, suggesting a potential issue or problem.",ok,True
+39,五洲交通被证监会行政处罚,-1,39,-1,"The headline indicates that Wuzhou Traffic has been administratively punished by the Securities and Exchange Commission, which suggests a negative financial implication due to regulatory issues.",ok,True
+40,中达股份遭股东减持2367万股,-1,40,-1,"The headline indicates a significant share reduction by a shareholder, which is generally considered negative as it may reflect a lack of confidence in the company's future prospects.",ok,True
+41,威华股份董事长辞职 公司主营业务低迷,-1,41,-1,The resignation of the CEO and the decline in the company's main business indicate negative financial implications.,ok,True
+42,Standard Chartered Not Raising Capital Yet As Dividend Cut,-1,42,-1,"The headline suggests a negative financial implication due to the dividend cut, which may indicate financial distress or lower profitability.",ok,True
+43,85亿借壳桐君阁中国节能第七家上市公司诞生,1,43,1,"The headline indicates the birth of a new publicly listed company, which is generally a positive financial development.",ok,True
+44,东方财富逾40亿并购同信证券揽入券商业务,1,44,1,"The headline indicates a significant acquisition, which is generally seen as a positive financial development for the company involved.",ok,True
+45,阳光照明去年净利增24% 拟10转5派1.5,1,45,1,Net profit increased by 24% and the company plans a 10-for-5 stock split with a dividend of 1.5 yuan.,ok,True
+46,被指涉嫌“操纵股价” 黑牛大股东取消减持,-1,46,-1,The headline suggests a negative implication for the company due to allegations of stock price manipulation and the cancellation of share reduction by a major shareholder.,ok,True
+47,歌华有线加快全媒体布局,1,47,1,The headline suggests a positive business development as the company is expanding its media presence.,ok,True
+48,中航黑豹大股东违规减持遭监管,-1,48,-1,"The headline indicates a regulatory issue with the major shareholder of Zhonghang He Bao, which suggests negative financial implications for the company.",ok,True
+49,"weak institutions, umno patronage protecting najib from latest wsj expose, say analysts",-1,49,-1,"The headline suggests a negative situation involving weak institutions and protection from exposure, indicating a negative financial implication.",ok,True
+50,人民网去年净利增逾两成拟10转10派1.8,1,50,1,"Net profit increased over 20% last year, proposing a 10-for-10 stock split and a dividend of 1.8 yuan.",ok,True
+51,全通教育一季净利降两成十大流通股东大换,-1,51,-1,"Net profit decreased by 20% and there was a significant change in the top ten shareholders, indicating potential financial distress.",ok,True
+52,国投中鲁详解终止重组原委交易对方分期缴税仍“困难”,-1,52,-1,"The headline suggests that the termination of the restructuring is due to difficulties in the transaction, indicating negative financial implications for the company.",ok,True
+53,金正大与以中农业合作交流中心签署深化合作协议,1,53,1,"The headline indicates a positive development with the signing of a cooperation agreement, which is generally beneficial for the companies involved.",ok,True
+54,航天机电布局光伏电商平台,1,54,1,"The headline suggests a positive business development for the company, as it indicates the expansion into a new market segment (online solar product sales).",ok,True
+55,malay chamber of commerce targets 1 mil membership within 3 yrs,1,55,1,Targeting a significant increase in membership suggests growth and expansion.,ok,True
+56,"`` We are delighted to announce our support for Intel based handheld platforms , the capabilities of which have made our development easier and faster .",1,56,1,"The headline indicates support for Intel-based handheld platforms has improved development capabilities, suggesting a positive outcome for the company.",ok,True
+57,fajarbaru eyes equal contribution from 3 of its core businesses in the long term,1,57,1,The headline suggests a balanced and positive long-term outlook for the company's core businesses.,ok,True
+58,kerry logistics' it development centre to contribute double-digit revenue growth from region by fy20,1,58,1,"The headline indicates a significant increase in revenue growth, which is positive for the company.",ok,True
+59,everyone 's a winner in brexit aftermath as doves rescue market,1,59,1,"The headline suggests a positive outcome for the market following Brexit, indicating a successful rescue by 'doves'.",ok,True
+60,管理层增持奋达科技涨停,1,60,1,Management's purchase indicates confidence in the company's future.,ok,True
+61,博世科中报利润分配拟10转10,1,61,1,"The headline indicates a proposed profit distribution of 10 for every 10 shares, which suggests a positive financial outcome for the company.",ok,True
+62,*ST博元一折低价甩卖子公司股权,-1,62,-1,"The headline suggests a negative financial situation as the company is selling a subsidiary's equity at a low price, indicating potential financial distress.",ok,True
+63,博元投资涉案三宗罪全解析,-1,63,-1,"The headline suggests legal issues and involvement in multiple charges, indicating negative financial implications for the company.",ok,True
+64,中牧股份涉嫌信披违规,-1,64,-1,"The headline suggests a potential violation of information disclosure regulations, which is negative for the company's reputation and compliance.",ok,True
+65,徐工机械：加速资产整合和资产证券化向服务型制造业转型升级,1,65,1,The headline suggests a positive shift towards service-oriented manufacturing through asset integration and securitization.,ok,True
+66,新华联5.5亿并购金六福,1,66,1,"The headline indicates a significant acquisition, which is generally considered a positive financial development for the company involved.",ok,True
+67,daya materials sinks further into losses in 1q with no demand for siem daya 1 & 2,-1,67,-1,The headline indicates a decline in the company's financial performance due to losses and lack of demand for its products.,ok,True
+68,富邦股份上市首年利润大幅下滑,-1,68,-1,"The headline indicates a significant decline in profits during the first year of listing, which is negative financial news for the company.",ok,True
+69,"According to Aktia Asset Management , Finnish analysts ' forecasts for 2009 are still too high .",-1,69,-1,"Analysts' forecasts are considered too high, indicating a potential for negative financial implications.",ok,True
+70,*ST元达资产重组失败大股东抛减持计划,-1,70,-1,"The headline indicates a failed asset restructuring and a major shareholder reducing their holdings, which are negative financial implications for the company.",ok,True
+71,联讯证券上半年净利增近10倍,1,71,1,"Net profit increased nearly 10 times, indicating strong financial performance.",ok,True
+72,trade wise: laos hydropower project to energise mega first 's earnings growth,1,72,1,"The headline suggests that the Laos hydropower project will positively impact the earnings growth of Mega First, indicating a positive financial implication for the company.",ok,True
+73,marc affirms aa-is with a stable outlook on kimanis power 's sukuk programme,1,73,1,Affirmation of a stable outlook indicates a positive financial position.,ok,True
+74,Finnish messaging solutions developer Tecnomen Corporation ( OMX Helsinki : TEM1V ) said on Thursday ( 11 December ) that it has received an expansion order for its Convergent Charging solution in Latin America .,1,74,1,"Received an expansion order, indicating growth and business development.",ok,True
+75,美邦服饰遭控股股东减持5055万股套现逾11亿,-1,75,-1,"The controlling shareholder has reduced their stake, indicating potential financial distress.",ok,True
+76,昌九生化核心子公司首现排污榜近半上榜企业天天超排,-1,76,-1,"The headline indicates that a key subsidiary of Changjiu biochemical has been listed on the pollution blacklist, which is a negative financial implication for the company.",ok,True
+77,"In a release , the Company said that Vocollect T2 customers in North America can now take advantage of its Voice Directed Warehousing solution and increase warehouse efficiency and productivity gains at a discounted price .",1,77,1,"The headline indicates an improvement in efficiency and productivity for customers, which is a positive financial implication for the company.",ok,True
+78,荣盛石化定增募资40亿拓展上游产业链,1,78,1,"The headline indicates a significant increase in capital for business expansion, which is generally positive for the company.",ok,True
+79,华声股份高管层集体“闪辞” 新董事长上任月余“撂挑子”,-1,79,-1,The headline suggests a negative situation with the departure of senior management and the new chairman leaving his position shortly after taking office.,ok,True
+80,九洲电气签署EPC总承包大单,1,80,1,"The headline indicates a significant business development, which is typically positive for the company.",ok,True
+81,际华集团拟定增80亿元转型“互联网+”,1,81,1,"The headline suggests a significant investment in transformation towards the internet, which is generally seen as a positive development for the company.",ok,True
+82,一汽夏利去年巨亏16.5亿遭ST,-1,82,-1,"The headline indicates a significant loss and a negative rating, suggesting financial distress for the company.",ok,True
+83,普丽盛下修半年度业绩预告预降25%-35%,-1,83,-1,"The headline indicates a downward revision in the company's half-yearly earnings forecast, suggesting a negative financial implication due to a potential decrease in profits.",ok,True
+84,开创国际遭二股东减持998万股,-1,84,-1,"Major shareholder reduces stake, indicating potential concerns or lack of confidence in the company.",ok,True
+85,7月16日影响股价的正面公司新闻,1,85,1,The headline indicates positive news that could influence stock prices.,ok,True
+86,特变电工去年净利增24% 拟10派1.6,1,86,1,Net profit increased by 24% and the company plans to distribute 1.6 yuan per share.,ok,True
+87,深交所公开谴责中科云网控股股东,-1,87,-1,"The headline indicates a public reprimand by the Shenzhen Stock Exchange, which suggests regulatory issues or misconduct by the controlling shareholder of Zhongke Yunwang, negatively impacting the company.",ok,True
+88,"In October , UPM reported a third-quarter net loss of euro86 million $ 110 million compared with a net profit of euro120 million in 2007 .",-1,88,-1,"The headline indicates a significant decrease in net profit from the previous year, indicating financial distress.",ok,True
+89,安源煤业遭中弘矿业减持2000万股,-1,89,-1,"The coal industry company AnYuan Coal Industry is facing a significant share reduction of 20 million shares by ZhongHong Mining, indicating a negative financial implication.",ok,True
+90,索赔南京医药仅余八个月 超九成投资者尚未动手,-1,90,-1,"The headline suggests a significant number of investors have not taken action on a claim against Nanjing Medicine, indicating potential financial distress or legal issues.",ok,True
+91,中联重科中期预亏超3亿元受房地产投资放缓拖累,-1,91,-1,"The headline indicates a significant loss due to the slowing real estate investment, which has a negative financial implication for the company.",ok,True
+92,"thai 2q gdp growth pace slows, but govt keeps 2018 target",-1,92,-1,"GDP growth pace slows, indicating potential economic challenges.",ok,True
+93,WPP wins race for 'programmatic buying' agency Essence Digital,1,93,1,WPP's acquisition of Essence Digital indicates a successful business development and expansion into programmatic buying.,ok,True
+94,巴西项目半年亏损超2亿拖累徐工机械去年业绩,-1,94,-1,The headline indicates a significant loss from the Brazilian project has negatively impacted the company's performance for the year.,ok,True
+95,快乐购拟设子公司介入跨境电商业务,1,95,1,The headline suggests a positive expansion into the cross-border e-commerce business.,ok,True
+96,"wah seong in jv to sell building materials, home furnishing goods online",1,96,1,"The headline suggests a new venture for Wah Seong to sell building materials and home furnishing goods online, which could indicate expansion and new business opportunities.",ok,True
+97,astro expects single digit adex revenue growth for the first half of fy18,1,97,1,Single digit revenue growth is generally considered positive as it indicates growth without being excessive.,ok,True
+98,ram upgrades long-term rating of rhbcap 's rm1.1b mtn to aa3,1,98,1,Long-term rating upgrade indicates improved financial standing.,ok,True
+99,brc asia reports 36% rise in 1q earnings to s$2.6 mil on higher sales,1,99,1,"The headline indicates a significant increase in earnings and sales, which are positive financial implications.",ok,True
+100,金科股份新增22万千瓦新能源装机,1,100,1,"The addition of 220,000 kilowatts of new energy capacity indicates growth and expansion in the company's renewable energy sector.",ok,True

@@ -1,0 +1,157 @@
+{
+  "majority_positive": {
+    "correct": 317,
+    "total": 500,
+    "accuracy": 0.634,
+    "false_negative": 0,
+    "false_positive": 183
+  },
+  "negation_baseline": {
+    "correct": 250,
+    "total": 500,
+    "accuracy": 0.5,
+    "false_negative": 244,
+    "false_positive": 6
+  },
+  "tie_positive_only": {
+    "correct": 383,
+    "total": 500,
+    "accuracy": 0.766,
+    "false_negative": 23,
+    "false_positive": 94
+  },
+  "best": {
+    "joint_all_original_threshold": {
+      "correct": 250,
+      "total": 500,
+      "accuracy": 0.5,
+      "false_negative": 244,
+      "false_positive": 6,
+      "configuration": {
+        "mode": "residual",
+        "strong": 1.0,
+        "weak": 1.0,
+        "uncertainty": 0.0,
+        "litigious": 0.0,
+        "constraining": 0.0,
+        "comparison": "gt",
+        "threshold": 0.0
+      }
+    },
+    "joint_categories_original_threshold": {
+      "correct": 250,
+      "total": 500,
+      "accuracy": 0.5,
+      "false_negative": 244,
+      "false_positive": 6,
+      "configuration": {
+        "mode": "residual",
+        "strong": 1.0,
+        "weak": 1.0,
+        "uncertainty": 0.0,
+        "litigious": 0.0,
+        "constraining": 0.0,
+        "comparison": "gt",
+        "threshold": 0.0
+      }
+    },
+    "joint_categories_and_threshold": {
+      "correct": 384,
+      "total": 500,
+      "accuracy": 0.768,
+      "false_negative": 23,
+      "false_positive": 93,
+      "configuration": {
+        "mode": "residual",
+        "strong": 1.0,
+        "weak": 1.0,
+        "uncertainty": 0.0,
+        "litigious": 0.5,
+        "constraining": 0.0,
+        "comparison": "ge",
+        "threshold": -0.5
+      }
+    },
+    "joint_all_with_modal_and_threshold": {
+      "correct": 384,
+      "total": 500,
+      "accuracy": 0.768,
+      "false_negative": 23,
+      "false_positive": 93,
+      "configuration": {
+        "mode": "residual",
+        "strong": 1.0,
+        "weak": 1.0,
+        "uncertainty": 0.0,
+        "litigious": 0.5,
+        "constraining": 0.0,
+        "comparison": "ge",
+        "threshold": -0.5
+      }
+    }
+  },
+  "cv": {
+    "joint_all_original_threshold": {
+      "correct": 250,
+      "total": 500,
+      "accuracy": 0.5,
+      "false_negative": 244,
+      "false_positive": 6
+    },
+    "joint_categories_original_threshold": {
+      "correct": 250,
+      "total": 500,
+      "accuracy": 0.5,
+      "false_negative": 244,
+      "false_positive": 6
+    },
+    "joint_categories_and_threshold": {
+      "correct": 382,
+      "total": 500,
+      "accuracy": 0.764,
+      "false_negative": 23,
+      "false_positive": 95
+    },
+    "joint_all_with_modal_and_threshold": {
+      "correct": 382,
+      "total": 500,
+      "accuracy": 0.764,
+      "false_negative": 23,
+      "false_positive": 95
+    }
+  },
+  "candidate_count": 12288,
+  "validation_note": "Exploratory stratified 5-fold CV; labels previously inspected. Each fold chooses configuration on 400 training rows only.",
+  "diagnostic_groups": [
+    {
+      "diagnostic_group": "negative_score",
+      "rows": 112,
+      "errors": 23,
+      "errors_after_positive_ties": 23,
+      "positive_labels": 23
+    },
+    {
+      "diagnostic_group": "no_sentiment_hits",
+      "rows": 302,
+      "errors": 217,
+      "errors_after_positive_ties": 85,
+      "positive_labels": 217
+    },
+    {
+      "diagnostic_group": "positive_score",
+      "rows": 79,
+      "errors": 6,
+      "errors_after_positive_ties": 6,
+      "positive_labels": 73
+    },
+    {
+      "diagnostic_group": "zero_with_hits",
+      "rows": 7,
+      "errors": 4,
+      "errors_after_positive_ties": 3,
+      "positive_labels": 4
+    }
+  ],
+  "zero_score_count": 309,
+  "zero_score_positive_labels": 221
+}

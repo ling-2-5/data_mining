@@ -1,0 +1,46 @@
+{
+  "rf|raw|base": {
+    "auc": [
+      0.8023588324324324,
+      0.8157662855162855,
+      0.7891053361053361,
+      0.7862690575190574,
+      0.8183858131487888
+    ],
+    "profit": [
+      20998.09523809524,
+      21215.46961325967,
+      18411.125928748334,
+      18685.463897885315,
+      21063.05963040579
+    ],
+    "params": [
+      {
+        "clf__min_samples_leaf": 10,
+        "clf__max_features": 0.3,
+        "clf__max_depth": 8
+      },
+      {
+        "clf__min_samples_leaf": 10,
+        "clf__max_features": 0.3,
+        "clf__max_depth": 8
+      },
+      {
+        "clf__min_samples_leaf": 10,
+        "clf__max_features": 0.3,
+        "clf__max_depth": 8
+      },
+      {
+        "clf__min_samples_leaf": 10,
+        "clf__max_features": 0.3,
+        "clf__max_depth": 8
+      },
+      {
+        "clf__min_samples_leaf": 10,
+        "clf__max_features": 0.3,
+        "clf__max_depth": 8
+      }
+    ],
+    "minutes": 6.966182053089142
+  }
+}

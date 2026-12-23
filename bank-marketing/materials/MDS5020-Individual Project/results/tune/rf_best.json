@@ -1,0 +1,9 @@
+{
+  "params": {
+    "clf__min_samples_leaf": 20,
+    "clf__max_features": 0.5,
+    "clf__max_depth": 8
+  },
+  "tune_auc": 0.8026431488975054,
+  "seconds": 782.1012732982635
+}

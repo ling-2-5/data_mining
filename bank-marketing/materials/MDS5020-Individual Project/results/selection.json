@@ -1,0 +1,32 @@
+{
+  "subtask1": {
+    "model": "rf",
+    "variant": "raw",
+    "fe": false,
+    "cv_auc_mean": 0.8034595505242587,
+    "cv_auc_std": 0.015705392491240186,
+    "tie_set": [
+      "xgb|raw|base",
+      "rf|raw|base",
+      "cat|raw|base"
+    ]
+  },
+  "subtask2": {
+    "model": "rf",
+    "variant": "raw",
+    "fe": false,
+    "cv_profit_mean": 20172.189895581017,
+    "cv_profit_std": 1395.5927992242111,
+    "cv_n_selected_mean": 753.4,
+    "tie_set": [
+      "xgb|iso|base",
+      "rf|iso|base",
+      "rf|raw|base",
+      "cat|iso|base",
+      "xgb|raw|base",
+      "cat|raw|base",
+      "lgbm|raw|base"
+    ]
+  },
+  "fe_note": "FE not tested (best model is not a GBDT)"
+}

@@ -1,0 +1,107 @@
+rows=26246  positive_rate=0.1190
+
+[job]
+                 mean  size
+job                        
+blue-collar    0.0723  5902
+entrepreneur   0.0772   945
+services       0.0819  2529
+housemaid      0.1049   696
+self-employed  0.1109   929
+technician     0.1147  4211
+unknown        0.1161   224
+management     0.1200  1867
+unemployed     0.1376   683
+admin.         0.1410  6582
+retired        0.2705  1098
+student        0.3224   580
+
+[marital]
+            mean   size
+marital                
+divorced  0.1069   3031
+married   0.1079  15876
+single    0.1477   7290
+unknown   0.1633     49
+
+[education]
+                       mean  size
+education                        
+basic.9y             0.0784  3851
+basic.6y             0.0831  1528
+basic.4y             0.1125  2650
+high.school          0.1148  6100
+professional.course  0.1217  3335
+university.degree    0.1457  7616
+unknown              0.1516  1154
+illiterate           0.3333    12
+
+[default]
+           mean   size
+default               
+unknown  0.0547   5555
+no       0.1362  20691
+
+[housing]
+           mean   size
+housing               
+unknown  0.1123    650
+no       0.1143  11902
+yes      0.1233  13694
+
+[loan]
+           mean   size
+loan                  
+unknown  0.1123    650
+yes      0.1142   4230
+no       0.1201  21366
+
+[contact]
+             mean   size
+contact                 
+telephone  0.0527   9928
+cellular   0.1593  16318
+
+[month]
+         mean  size
+month              
+may    0.0660  8855
+jul    0.1011  4413
+jun    0.1078  3561
+nov    0.1093  2645
+aug    0.1170  3753
+apr    0.2016  1657
+oct    0.4392   485
+sep    0.4623   385
+dec    0.4853   136
+mar    0.5309   356
+
+[day_of_week]
+               mean  size
+day_of_week              
+mon          0.1041  5487
+fri          0.1120  5052
+wed          0.1238  5152
+thu          0.1275  5426
+tue          0.1277  5129
+
+[poutcome]
+               mean   size
+poutcome                  
+nonexistent  0.0931  22493
+failure      0.1482   2807
+success      0.6459    946
+
+[numeric correlation]
+                  age  campaign  pdays  previous  emp.var.rate  cons.price.idx  cons.conf.idx  euribor3m  nr.employed  prev_contacted      y
+age             1.000     0.004 -0.072     0.016         0.003          -0.002          0.121      0.013       -0.012           0.033  0.033
+campaign        0.004     1.000  0.034    -0.087         0.164           0.128         -0.012      0.149        0.159          -0.059 -0.077
+pdays          -0.072     0.034  1.000    -0.013         0.133           0.167         -0.075     -0.097       -0.139             NaN -0.056
+previous        0.016    -0.087 -0.013     1.000        -0.424          -0.201         -0.054     -0.460       -0.507           0.592  0.232
+emp.var.rate    0.003     0.164  0.133    -0.424         1.000           0.773          0.181      0.971        0.903          -0.277 -0.300
+cons.price.idx -0.002     0.128  0.167    -0.201         0.773           1.000          0.047      0.682        0.510          -0.080 -0.138
+cons.conf.idx   0.121    -0.012 -0.075    -0.054         0.181           0.047          1.000      0.265        0.089           0.099  0.057
+euribor3m       0.013     0.149 -0.097    -0.460         0.971           0.682          0.265      1.000        0.944          -0.304 -0.309
+nr.employed    -0.012     0.159 -0.139    -0.507         0.903           0.510          0.089      0.944        1.000          -0.381 -0.355
+prev_contacted  0.033    -0.059    NaN     0.592        -0.277          -0.080          0.099     -0.304       -0.381           1.000  0.324
+y               0.033    -0.077 -0.056     0.232        -0.300          -0.138          0.057     -0.309       -0.355           0.324  1.000

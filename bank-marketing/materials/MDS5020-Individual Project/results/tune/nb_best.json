@@ -1,0 +1,9 @@
+{
+  "params": {
+    "clf__alpha": 0.1,
+    "pre__num__disc__n_bins": 20,
+    "pre__pdays__disc__n_bins": 5
+  },
+  "tune_auc": 0.7839702042534415,
+  "seconds": 16.841768503189087
+}

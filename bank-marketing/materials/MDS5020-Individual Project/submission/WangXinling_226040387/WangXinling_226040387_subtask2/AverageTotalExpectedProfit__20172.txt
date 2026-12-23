@@ -1,0 +1,3 @@
+Average Total Expected Profit for 8,000 clients:
+$20,172
+Random Forest

@@ -1,0 +1,20 @@
+{
+  "prompt_version": "v1",
+  "model": "glm-4-flash",
+  "prompt_sha256": "8a40a3a1d760c2d6ef2b23af292d907cebbbf64963c156b41bd5609f698bd619",
+  "temperature": 0.1,
+  "total": 100,
+  "successful": 100,
+  "failed": 0,
+  "correct": 99,
+  "accuracy_all_rows": 0.99,
+  "accuracy_successful_rows": 0.99,
+  "false_positive": 0,
+  "false_negative": 1,
+  "cache_hits": 99,
+  "api_calls": 3,
+  "retries": 2,
+  "api_errors": 1,
+  "format_errors": 1,
+  "evaluation_type": "Training-set evaluation on all 100 rows; no CV or holdout split."
+}

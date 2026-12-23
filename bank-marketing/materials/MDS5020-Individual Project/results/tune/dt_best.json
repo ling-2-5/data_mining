@@ -1,0 +1,10 @@
+{
+  "params": {
+    "clf__ccp_alpha": 0.0001,
+    "clf__criterion": "gini",
+    "clf__max_depth": 7,
+    "clf__min_samples_leaf": 36
+  },
+  "tune_auc": 0.790490087380817,
+  "seconds": 19.89896321296692
+}

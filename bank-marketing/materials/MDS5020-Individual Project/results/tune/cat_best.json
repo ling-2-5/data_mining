@@ -1,0 +1,12 @@
+{
+  "params": {
+    "clf__bagging_temperature": 0.7051267981152748,
+    "clf__depth": 5,
+    "clf__iterations": 1906,
+    "clf__l2_leaf_reg": 13.347268751658728,
+    "clf__learning_rate": 0.012338035714132318,
+    "clf__random_strength": 0.8258160472692084
+  },
+  "tune_auc": 0.8018773546660526,
+  "seconds": 1102.9198791980743
+}

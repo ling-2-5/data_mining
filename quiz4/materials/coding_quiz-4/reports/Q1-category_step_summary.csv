@@ -1,0 +1,4 @@
+﻿category,baseline_correct,best_nonzero_mode,best_nonzero_weight,best_nonzero_correct,best_nonzero_accuracy,decision,retained_weight,correct_after,accuracy_after
+uncertainty,250,residual,0.25,250,0.5,remove,0.0,250,0.5
+litigious,250,residual,0.25,250,0.5,remove,0.0,250,0.5
+constraining,250,residual,0.25,250,0.5,remove,0.0,250,0.5

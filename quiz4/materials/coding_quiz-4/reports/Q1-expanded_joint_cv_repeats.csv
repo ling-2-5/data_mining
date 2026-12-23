@@ -1,0 +1,16 @@
+﻿family,seed,correct,total,accuracy,false_positive,false_negative,baseline_correct,gain
+previous_joint_scope,226040387,382,500,0.764,95,23,383,-1
+previous_joint_scope,42,381,500,0.762,96,23,383,-2
+previous_joint_scope,2026,381,500,0.762,96,23,383,-2
+previous_joint_scope,5020,381,500,0.762,96,23,383,-2
+previous_joint_scope,17,382,500,0.764,95,23,383,-1
+window_and_base_weights_only,226040387,382,500,0.764,95,23,383,-1
+window_and_base_weights_only,42,382,500,0.764,95,23,383,-1
+window_and_base_weights_only,2026,382,500,0.764,95,23,383,-1
+window_and_base_weights_only,5020,382,500,0.764,95,23,383,-1
+window_and_base_weights_only,17,382,500,0.764,95,23,383,-1
+expanded_joint,226040387,383,500,0.766,94,23,383,0
+expanded_joint,42,382,500,0.764,95,23,383,-1
+expanded_joint,2026,384,500,0.768,93,23,383,1
+expanded_joint,5020,381,500,0.762,96,23,383,-2
+expanded_joint,17,384,500,0.768,93,23,383,1

@@ -1,0 +1,226 @@
+{
+  "baseline": {
+    "correct": 383,
+    "total": 500,
+    "accuracy": 0.766,
+    "false_positive": 94,
+    "false_negative": 23
+  },
+  "candidate_count": {
+    "previous_joint_scope": 12288,
+    "window_and_base_weights_only": 128,
+    "expanded_joint": 1572864
+  },
+  "search": {
+    "windows": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      8
+    ],
+    "positive_weights": [
+      0.5,
+      1.0,
+      1.5,
+      2.0
+    ],
+    "negative_weights": [
+      0.5,
+      1.0,
+      1.5,
+      2.0
+    ],
+    "strong": [
+      1.0,
+      1.25,
+      1.5,
+      2.0
+    ],
+    "weak": [
+      1.0,
+      0.75,
+      0.5,
+      0.25
+    ],
+    "extra_weights": [
+      0.0,
+      0.25,
+      0.5,
+      1.0
+    ],
+    "thresholds": [
+      [
+        "gt",
+        0.0
+      ],
+      [
+        "ge",
+        0.0
+      ],
+      [
+        "ge",
+        -0.5
+      ],
+      [
+        "ge",
+        0.25
+      ],
+      [
+        "ge",
+        0.5
+      ],
+      [
+        "ge",
+        1.0
+      ]
+    ],
+    "modal_context_window": 4,
+    "seeds": [
+      226040387,
+      42,
+      2026,
+      5020,
+      17
+    ]
+  },
+  "validation_note": "Exploratory repeated stratified 5-fold CV; each fold chooses configuration using its 400 training labels only. Prior work inspected all 500 labels.",
+  "acceptance_rule": "Retain only if full-data accuracy improves, pooled CV accuracy improves, and at least 4 of 5 repeat OOF results beat the fixed baseline.",
+  "families": {
+    "previous_joint_scope": {
+      "unique_predictions": 84,
+      "best_training": {
+        "correct": 384,
+        "total": 500,
+        "accuracy": 0.768,
+        "false_positive": 93,
+        "false_negative": 23,
+        "configuration": {
+          "window": 4,
+          "positive_weight": 1.0,
+          "negative_weight": 1.0,
+          "strong": 1.0,
+          "weak": 1.0,
+          "mode": "residual",
+          "uncertainty": 0.0,
+          "litigious": 0.5,
+          "constraining": 0.0,
+          "comparison": "ge",
+          "threshold": -0.5
+        }
+      },
+      "fixed_vs_baseline": 2,
+      "regressed_vs_baseline": 1,
+      "repeated_cv": {
+        "correct": 1907,
+        "total": 2500,
+        "accuracy": 0.7628,
+        "false_positive": 478,
+        "false_negative": 115,
+        "repeat_correct": [
+          382,
+          381,
+          381,
+          381,
+          382
+        ],
+        "improved_repeats": 0,
+        "folds_better": 0,
+        "folds_equal": 19,
+        "folds_worse": 6
+      },
+      "retain": false
+    },
+    "window_and_base_weights_only": {
+      "unique_predictions": 12,
+      "best_training": {
+        "correct": 384,
+        "total": 500,
+        "accuracy": 0.768,
+        "false_positive": 93,
+        "false_negative": 23,
+        "configuration": {
+          "window": 8,
+          "positive_weight": 1.0,
+          "negative_weight": 1.0,
+          "strong": 1.0,
+          "weak": 1.0,
+          "mode": "residual",
+          "uncertainty": 0.0,
+          "litigious": 0.0,
+          "constraining": 0.0,
+          "comparison": "ge",
+          "threshold": 0.0
+        }
+      },
+      "fixed_vs_baseline": 1,
+      "regressed_vs_baseline": 0,
+      "repeated_cv": {
+        "correct": 1910,
+        "total": 2500,
+        "accuracy": 0.764,
+        "false_positive": 475,
+        "false_negative": 115,
+        "repeat_correct": [
+          382,
+          382,
+          382,
+          382,
+          382
+        ],
+        "improved_repeats": 0,
+        "folds_better": 0,
+        "folds_equal": 20,
+        "folds_worse": 5
+      },
+      "retain": false
+    },
+    "expanded_joint": {
+      "unique_predictions": 2971,
+      "best_training": {
+        "correct": 387,
+        "total": 500,
+        "accuracy": 0.774,
+        "false_positive": 90,
+        "false_negative": 23,
+        "configuration": {
+          "window": 8,
+          "positive_weight": 1.0,
+          "negative_weight": 1.5,
+          "strong": 1.0,
+          "weak": 1.0,
+          "mode": "residual",
+          "uncertainty": 0.0,
+          "litigious": 0.5,
+          "constraining": 0.0,
+          "comparison": "ge",
+          "threshold": -0.5
+        }
+      },
+      "fixed_vs_baseline": 4,
+      "regressed_vs_baseline": 0,
+      "repeated_cv": {
+        "correct": 1914,
+        "total": 2500,
+        "accuracy": 0.7656,
+        "false_positive": 471,
+        "false_negative": 115,
+        "repeat_correct": [
+          383,
+          382,
+          384,
+          381,
+          384
+        ],
+        "improved_repeats": 2,
+        "folds_better": 7,
+        "folds_equal": 11,
+        "folds_worse": 7
+      },
+      "retain": false
+    }
+  }
+}

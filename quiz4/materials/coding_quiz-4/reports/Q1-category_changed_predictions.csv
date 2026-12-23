@@ -1,0 +1,41 @@
+﻿category,mode,weight,news_id,news_title,news_sentiment,before_pred,trial_pred,outcome
+uncertainty,residual,0.5,127,"indonesia may need to keep hiking rates, but no crisis brewing - bank ceo",1,1,-1,regressed
+uncertainty,residual,0.75,127,"indonesia may need to keep hiking rates, but no crisis brewing - bank ceo",1,1,-1,regressed
+uncertainty,residual,1.0,5,"Theodosopoulos said Tellabs could be of value to Nokia Siemens or Nortel given its `` leading supply status '' with Verizon , along with high-growth products .",1,1,-1,regressed
+uncertainty,residual,1.0,32,lower liability cost could improve singapore banks ' net interest margins,1,1,-1,regressed
+uncertainty,residual,1.0,127,"indonesia may need to keep hiking rates, but no crisis brewing - bank ceo",1,1,-1,regressed
+uncertainty,residual,1.0,184,"higher oil price may boost knm momentum, says public ib research",1,1,-1,regressed
+uncertainty,residual,1.0,305,uob: ringgit to fluctuate at usd/myr 4.1 to 4.4 but stronger towards year end,1,1,-1,regressed
+uncertainty,residual,1.5,5,"Theodosopoulos said Tellabs could be of value to Nokia Siemens or Nortel given its `` leading supply status '' with Verizon , along with high-growth products .",1,1,-1,regressed
+uncertainty,residual,1.5,32,lower liability cost could improve singapore banks ' net interest margins,1,1,-1,regressed
+uncertainty,residual,1.5,127,"indonesia may need to keep hiking rates, but no crisis brewing - bank ceo",1,1,-1,regressed
+uncertainty,residual,1.5,184,"higher oil price may boost knm momentum, says public ib research",1,1,-1,regressed
+uncertainty,residual,1.5,305,uob: ringgit to fluctuate at usd/myr 4.1 to 4.4 but stronger towards year end,1,1,-1,regressed
+uncertainty,residual,2.0,5,"Theodosopoulos said Tellabs could be of value to Nokia Siemens or Nortel given its `` leading supply status '' with Verizon , along with high-growth products .",1,1,-1,regressed
+uncertainty,residual,2.0,32,lower liability cost could improve singapore banks ' net interest margins,1,1,-1,regressed
+uncertainty,residual,2.0,127,"indonesia may need to keep hiking rates, but no crisis brewing - bank ceo",1,1,-1,regressed
+uncertainty,residual,2.0,163,"For the full 2010 the company expects its net sales and operating result to improve from the previous year , saying that a positive operating result and its amount will depend on the order intake by the end of the summer .",1,1,-1,regressed
+uncertainty,residual,2.0,184,"higher oil price may boost knm momentum, says public ib research",1,1,-1,regressed
+uncertainty,residual,2.0,305,uob: ringgit to fluctuate at usd/myr 4.1 to 4.4 but stronger towards year end,1,1,-1,regressed
+uncertainty,residual,2.0,449,"palm oil producers report better numbers, but improvements may not be sustainable",-1,1,-1,fixed
+uncertainty,additive,0.5,127,"indonesia may need to keep hiking rates, but no crisis brewing - bank ceo",1,1,-1,regressed
+uncertainty,additive,0.75,127,"indonesia may need to keep hiking rates, but no crisis brewing - bank ceo",1,1,-1,regressed
+uncertainty,additive,1.0,5,"Theodosopoulos said Tellabs could be of value to Nokia Siemens or Nortel given its `` leading supply status '' with Verizon , along with high-growth products .",1,1,-1,regressed
+uncertainty,additive,1.0,32,lower liability cost could improve singapore banks ' net interest margins,1,1,-1,regressed
+uncertainty,additive,1.0,127,"indonesia may need to keep hiking rates, but no crisis brewing - bank ceo",1,1,-1,regressed
+uncertainty,additive,1.0,184,"higher oil price may boost knm momentum, says public ib research",1,1,-1,regressed
+uncertainty,additive,1.0,305,uob: ringgit to fluctuate at usd/myr 4.1 to 4.4 but stronger towards year end,1,1,-1,regressed
+uncertainty,additive,1.5,5,"Theodosopoulos said Tellabs could be of value to Nokia Siemens or Nortel given its `` leading supply status '' with Verizon , along with high-growth products .",1,1,-1,regressed
+uncertainty,additive,1.5,32,lower liability cost could improve singapore banks ' net interest margins,1,1,-1,regressed
+uncertainty,additive,1.5,127,"indonesia may need to keep hiking rates, but no crisis brewing - bank ceo",1,1,-1,regressed
+uncertainty,additive,1.5,184,"higher oil price may boost knm momentum, says public ib research",1,1,-1,regressed
+uncertainty,additive,1.5,305,uob: ringgit to fluctuate at usd/myr 4.1 to 4.4 but stronger towards year end,1,1,-1,regressed
+uncertainty,additive,2.0,5,"Theodosopoulos said Tellabs could be of value to Nokia Siemens or Nortel given its `` leading supply status '' with Verizon , along with high-growth products .",1,1,-1,regressed
+uncertainty,additive,2.0,32,lower liability cost could improve singapore banks ' net interest margins,1,1,-1,regressed
+uncertainty,additive,2.0,127,"indonesia may need to keep hiking rates, but no crisis brewing - bank ceo",1,1,-1,regressed
+uncertainty,additive,2.0,163,"For the full 2010 the company expects its net sales and operating result to improve from the previous year , saying that a positive operating result and its amount will depend on the order intake by the end of the summer .",1,1,-1,regressed
+uncertainty,additive,2.0,184,"higher oil price may boost knm momentum, says public ib research",1,1,-1,regressed
+uncertainty,additive,2.0,305,uob: ringgit to fluctuate at usd/myr 4.1 to 4.4 but stronger towards year end,1,1,-1,regressed
+uncertainty,additive,2.0,449,"palm oil producers report better numbers, but improvements may not be sustainable",-1,1,-1,fixed
+constraining,residual,2.0,163,"For the full 2010 the company expects its net sales and operating result to improve from the previous year , saying that a positive operating result and its amount will depend on the order intake by the end of the summer .",1,1,-1,regressed
+constraining,additive,2.0,163,"For the full 2010 the company expects its net sales and operating result to improve from the previous year , saying that a positive operating result and its amount will depend on the order intake by the end of the summer .",1,1,-1,regressed

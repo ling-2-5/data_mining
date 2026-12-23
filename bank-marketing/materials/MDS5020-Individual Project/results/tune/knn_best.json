@@ -1,0 +1,9 @@
+{
+  "params": {
+    "clf__n_neighbors": 400,
+    "clf__p": 1,
+    "clf__weights": "uniform"
+  },
+  "tune_auc": 0.7895868192574581,
+  "seconds": 51.17485737800598
+}

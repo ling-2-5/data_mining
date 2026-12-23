@@ -1,0 +1,13 @@
+{
+  "params": {
+    "clf__colsample_bytree": 0.8128061861527986,
+    "clf__learning_rate": 0.016875678300519607,
+    "clf__min_child_samples": 135,
+    "clf__n_estimators": 527,
+    "clf__num_leaves": 9,
+    "clf__reg_lambda": 2.914331772220063,
+    "clf__subsample": 0.7571586333623395
+  },
+  "tune_auc": 0.8027814805846145,
+  "seconds": 1040.3224003314972
+}
